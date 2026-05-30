@@ -1,11 +1,9 @@
-# AGRO_BEST
+# RoadHealth AI
 
-Agro Best Project.
+RoadHealth AI (Pavement Monitoring & Municipal Maintenance Management System)
 
 ## Branches
 - `main`: Main production branch.
-- `branch_karthi`: Development branch for Karthi.
-- `branch_sanjay`: Development branch for Sanjay.
 
 ---
 
